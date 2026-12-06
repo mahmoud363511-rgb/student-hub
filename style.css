@@ -1,0 +1,174 @@
+@import url('https://fonts.googleapis.com/css2?family=Cairo:wght@400;500;600;700;800&display=swap');
+
+* {
+  box-sizing: border-box;
+}
+
+body {
+  margin: 0;
+  padding: 18px;
+  direction: rtl;
+  font-family: 'Cairo', sans-serif;
+  background: #f0f4fa;
+  color: #172554;
+}
+
+/* رأس الموقع */
+header {
+  max-width: 1100px;
+  margin: 10px auto 25px;
+  padding: 35px 28px;
+  border-radius: 24px;
+  color: white;
+  background: linear-gradient(135deg, #101d40, #2563eb);
+  box-shadow: 0 12px 30px #1e40af25;
+}
+
+header h1 {
+  margin: 0;
+  font-size: 30px;
+  font-weight: 800;
+}
+
+header p {
+  color: #dbeafe;
+  margin-bottom: 0;
+  font-size: 15px;
+}
+
+/* المحتوى */
+main {
+  max-width: 1100px;
+  margin: auto;
+  text-align: center;
+}
+
+.card {
+  background: white;
+  padding: 24px;
+  margin: 18px auto;
+  width: 100%;
+  border: 1px solid #e5eaf3;
+  border-radius: 20px;
+  box-shadow: 0 6px 22px #1725540a;
+  transition: 0.25s;
+}
+
+.card:hover {
+  transform: translateY(-4px);
+  box-shadow: 0 12px 28px #17255414;
+}
+
+.card h2 {
+  color: #1d4ed8;
+  font-size: 21px;
+  font-weight: 800;
+}
+
+.card p {
+  color: #64748b;
+  line-height: 1.8;
+}
+
+/* خانات الكتابة */
+input, select {
+  width: 100%;
+  padding: 14px;
+  margin: 9px 0;
+  border: 1px solid #dce4f0;
+  border-radius: 13px;
+  background: #f8faff;
+  font-family: inherit;
+  font-size: 15px;
+  outline: none;
+}
+
+input:focus, select:focus {
+  border-color: #2563eb;
+  box-shadow: 0 0 0 3px #2563eb18;
+}
+
+/* الأزرار */
+button {
+  padding: 13px 23px;
+  margin: 6px;
+  border: none;
+  border-radius: 12px;
+  background: linear-gradient(135deg, #2563eb, #1d4ed8);
+  color: white;
+  font-family: inherit;
+  font-size: 15px;
+  font-weight: 700;
+  cursor: pointer;
+  transition: 0.2s;
+}
+
+button:hover {
+  transform: translateY(-2px);
+  box-shadow: 0 6px 15px #2563eb35;
+}
+
+/* جدول المذاكرة */
+.study-item {
+  background: #eff6ff;
+  padding: 15px;
+  margin: 12px 0;
+  border-radius: 14px;
+  border-right: 4px solid #2563eb;
+}
+
+/* المهام */
+li {
+  text-align: right;
+  padding: 12px;
+  margin: 10px 0;
+  background: #f5f8ff;
+  border-radius: 12px;
+  list-style: none;
+}
+
+/* الموبايل */
+@media (max-width: 600px) {
+  body {
+    padding: 10px;
+  }
+
+  header {
+    padding: 25px 18px;
+    border-radius: 19px;
+  }
+
+  header h1 {
+    font-size: 25px;
+  }
+
+  .card {
+    padding: 18px;
+  }
+}
+/* شريط التنقل */
+.navbar {
+  max-width: 1100px;
+  margin: 15px auto 25px;
+  padding: 12px;
+  background: white;
+  border: 1px solid #e5eaf3;
+  border-radius: 16px;
+  display: flex;
+  justify-content: center;
+  flex-wrap: wrap;
+  gap: 10px;
+  box-shadow: 0 5px 18px #1725540a;
+}
+
+.navbar a {
+  text-decoration: none;
+  color: #1d4ed8;
+  font-weight: 700;
+  padding: 10px 14px;
+  border-radius: 10px;
+}
+
+.navbar a:hover {
+  background: #eff6ff;
+}
