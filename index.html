@@ -1,0 +1,65 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8">
+    <link rel="stylesheet" href="./style.css">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Pen</title>
+  </head>
+  <body>
+
+    <script src="./script.js"></script>
+  </body>
+</html>
+<div id="home"></div>
+<h1>🎓 بوابة الطالب</h1>
+<p>كل أدواتك الدراسية في مكان واحد</p>
+
+<div class="card">
+  <h2>📚 جدول المذاكرة</h2>
+  <p>نظم وقتك الدراسي</p>
+</div>
+
+<div class="card">
+<h2 id="grades">🧮 حساب الدرجات</h2>
+  <p>احسب مجموعك بسهولة</p>
+</div>
+<button onclick="calculateGrade()">
+  احسب نسبتي
+</button>
+<div class="card">
+<h2 id="tasks">📝 مهامي الدراسية</h2>
+
+  <input id="taskInput" placeholder="اكتب المادة أو المهمة">
+
+  <button onclick="addTask()">إضافة مهمة</button>
+
+  <ul id="taskList"></ul>
+</div>
+<div class="card">
+  <h2 id="schedule">📚 جدول المذاكرة</h2>
+  <input id="subject" placeholder="اسم المادة">
+
+  <select id="studyDay">
+    <option value="">اختار اليوم</option>
+    <option>السبت</option>
+    <option>الأحد</option>
+    <option>الإثنين</option>
+    <option>الثلاثاء</option>
+    <option>الأربعاء</option>
+    <option>الخميس</option>
+    <option>الجمعة</option>
+  </select>
+
+  <input id="studyTime" type="time">
+
+  <button onclick="addStudy()">إضافة للجدول</button>
+
+  <div id="studyList"></div>
+</div>
+<nav class="navbar">
+  <a href="#home">🏠 الرئيسية</a>
+  <a href="#schedule">📚 المذاكرة</a>
+  <a href="#tasks">📝 المهام</a>
+  <a href="#grades">🧮 الدرجات</a>
+</nav>
